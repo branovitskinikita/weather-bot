@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+weather_bot.sqlite3
+.env
+.DS_Store
